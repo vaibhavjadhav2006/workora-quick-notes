@@ -1,41 +1,42 @@
 # Quick Notes
 
-A small notes app: an Express API that keeps notes in a JSON file, and a page that lists, adds and deletes them with fetch(), without reloading.
+A small notes app built using Node.js and Express. It allows users to add, view and delete notes using JavaScript fetch() without reloading the page.
 
-**Live app:** PASTE YOUR RENDER LINK HERE
+**Live app:** https://workora-quick-notes.onrender.com
+
+**GitHub Repository:** https://github.com/vaibhavjadhav2006/workora-quick-notes
 
 **Built for:** Workora Full Stack Development, Task 1 (Quick Note Application)
 
-![Screenshot of the app](screenshot.png)
-
 ## What it does
 
-- Add a note of up to 500 characters; it appears at the top straight away
-- Delete a note
-- Clear error messages from the server, shown on the page
-- Works on phones and laptops
+- Add a note of up to 500 characters.
+- View all notes, newest first.
+- Delete notes.
+- Display clear error messages.
+- Responsive design for phones and laptops.
 
 ## Start it on your computer
 
 1. Install Node.js 22 or newer.
-2. In this folder, run `npm install`.
-3. Run `npm run dev` and open http://localhost:3000.
+2. Run `npm install`.
+3. Run `npm run dev`.
+4. Open http://localhost:3000.
 
 ## API
 
 | Method | Address | What it does |
 |---|---|---|
-| GET | /api/notes | Every note, newest first |
-| POST | /api/notes | Adds a note. Send `{ "text": "..." }`. Answers 201, or 400 with an error |
-| DELETE | /api/notes/:id | Deletes a note. Answers 204, or 404 |
-
-Every error comes back as JSON: `{ "error": "what went wrong" }`.
+| GET | /api/notes | Fetches all notes |
+| POST | /api/notes | Adds a new note |
+| DELETE | /api/notes/:id | Deletes a note |
 
 ## How I checked it
 
-- `npm run check` runs check-api.mjs against the running server (add a URL to test the live app).
-- WRITE ONE OR TWO LINES ON WHAT ELSE YOU TESTED BY HAND.
+- Ran `npm run check` and all 11 API checks passed.
+- Tested adding and deleting notes on the deployed live website.
+- Checked the responsive layout on mobile.
 
 ## What this project taught me
 
-WRITE TWO OR THREE SENTENCES IN YOUR OWN WORDS: WHAT WAS NEW, WHAT WAS HARD, WHAT YOU WOULD DO NEXT.
+I learned how to build a full-stack application using Node.js, Express and JavaScript. I learned how to create REST APIs, store notes in a JSON file and use fetch() to communicate with the backend. Deploying the project on Render helped me understand how to make a web application live.
